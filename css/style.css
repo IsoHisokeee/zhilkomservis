@@ -1442,10 +1442,52 @@ footer {
     color: #718096;
 }
 
+.mobile-table-hint {
+    display: none;
+}
+
+.contact-link {
+    display: inline-flex;
+    align-items: center;
+}
+
+@media (max-width: 480px) {
+    .hero::after {
+        background-image: none;
+    }
+
+    .mobile-table-hint {
+        display: block;
+        margin-bottom: 0.5rem;
+    }
+}
+
 /* ─── Responsive ─── */
 @media (max-width: 768px) {
     .hamburger {
         display: flex;
+        flex: 0 0 48px;
+        width: 48px;
+        height: 48px;
+    }
+
+    .hero-buttons .btn,
+    #repairForm button[type="submit"],
+    .contact-card .contact-link {
+        min-height: 48px;
+        font-size: 1rem;
+    }
+
+    #repairForm .form-group label,
+    #repairForm .form-group input,
+    #repairForm .form-group select,
+    #repairForm .form-group textarea {
+        font-size: 1rem;
+    }
+
+    #repairForm .form-group input,
+    #repairForm .form-group select {
+        min-height: 48px;
     }
 
     nav ul {
@@ -1460,6 +1502,9 @@ footer {
         gap: 0.6rem;
         transform: translateY(-120%);
         opacity: 0;
+        visibility: hidden;
+        max-height: calc(100dvh - 64px);
+        overflow-y: auto;
         transition: transform 0.3s ease, opacity 0.3s ease;
         z-index: 999;
         box-shadow: 0 10px 30px rgba(0,0,0,0.06);
@@ -1469,6 +1514,14 @@ footer {
     nav.open ul {
         transform: translateY(0);
         opacity: 1;
+        visibility: visible;
+    }
+
+    header nav li a {
+        display: flex;
+        align-items: center;
+        min-height: 48px;
+        font-size: 1rem;
     }
 
     nav ul li a.btn {
