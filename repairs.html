@@ -3,10 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script defer src="js/metrika.js"></script>
     <title>Заявки — ЖилКомСервис</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<noscript><img src="https://mc.yandex.ru/watch/114790564" style="position:absolute; left:-9999px;" alt=""></noscript>
 
 <header>
     <div class="container">
@@ -178,6 +180,14 @@ document.addEventListener("DOMContentLoaded", function() {
             return;
         }
 
+        if (!getHouseById(parseInt(houseSelect.value, 10)) ||
+            !document.getElementById("apartment").value.trim() ||
+            !document.getElementById("repairDesc").value.trim() ||
+            !/^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$/.test(phoneInput.value)) {
+            showToast("Проверьте адрес, квартиру, описание и номер телефона", "error");
+            return;
+        }
+
         var newId = requests.length > 0 ? Math.max.apply(Math, requests.map(function(r) { return r.id; })) + 1 : 1;
 
         var payment = parseInt(document.getElementById("repairPayment").value) || 0;
@@ -205,7 +215,17 @@ document.addEventListener("DOMContentLoaded", function() {
 
         requests.push(newReq);
 
-        saveRequests();
+        try {
+            saveRequests();
+        } catch (error) {
+            requests.pop();
+            showToast("Не удалось сохранить заявку. Повторите попытку.", "error");
+            return;
+        }
+
+        if (typeof window.trackRepairRequest === "function") {
+            window.trackRepairRequest();
+        }
         showToast("Заявка отправлена. Статус: запланирован" + (payment > 0 ? ". Взнос учтён в фонде дома" : ""), "success");
         this.reset();
         if (houseSelect.options.length > 0 && !houseSelect.disabled) houseSelect.selectedIndex = 0;
