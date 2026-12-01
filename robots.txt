@@ -1,3 +1,4 @@
 User-agent: *
-Disallow: /profile.html/ , /auth.html/
-Sitemap: https:/https://isohisokeee.github.io/zhilkomservis/sitemap.xml
+Disallow: /zhilkomservis/auth.html
+Disallow: /zhilkomservis/profile.html
+Sitemap: https://isohisokeee.github.io/zhilkomservis/sitemap.xml
