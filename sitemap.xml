@@ -1,45 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://github.io</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://isohisokeee.github.io/zhilkomservis/</loc>
   </url>
   <url>
-    <loc>https://github.iohouses.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://isohisokeee.github.io/zhilkomservis/houses.html</loc>
   </url>
   <url>
-    <loc>https://github.iotariffs.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://isohisokeee.github.io/zhilkomservis/tariffs.html</loc>
   </url>
   <url>
-    <loc>https://github.iokak-podat-zayavku-v-uk.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://isohisokeee.github.io/zhilkomservis/kak-podat-zayavku-v-uk.html</loc>
   </url>
   <url>
-    <loc>https://github.iorepairs.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://isohisokeee.github.io/zhilkomservis/repairs.html</loc>
   </url>
   <url>
-    <loc>https://github.iorequests.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://isohisokeee.github.io/zhilkomservis/requests.html</loc>
   </url>
   <url>
-    <loc>https://github.ioabout.html</loc>
-    <lastmod>2026-12-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://isohisokeee.github.io/zhilkomservis/about.html</loc>
   </url>
 </urlset>
