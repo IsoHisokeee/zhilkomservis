@@ -128,6 +128,9 @@ document.addEventListener("DOMContentLoaded", function() {
                     '<button class="btn btn-primary btn-sm" onclick="editProfileName()">Изменить имя</button>' +
                     '<button class="btn btn-ghost btn-sm" onclick="logOut()">Выйти</button>' +
                 '</div>' +
+                '<div id="profile-review-alert" hidden style="margin-top:0.8rem;">' +
+                    '<a id="profile-review-link" class="btn btn-warning btn-sm" href="reviews.html#review-moderation"></a>' +
+                '</div>' +
             '</div>' +
             '<div class="profile-card">' +
                 '<h2>Статистика заявок</h2>' +
@@ -201,5 +204,6 @@ function editProfileName() {
     }
 }
 </script>
+<script src="js/rewievs.js"></script>
 </body>
 </html>

@@ -916,6 +916,7 @@ footer {
 
 #review-moderation {
     margin-top: 2rem;
+    scroll-margin-top: 6rem;
 }
 
 #review-queue {

@@ -7,6 +7,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const moderation = document.getElementById("review-moderation");
     const queue = document.getElementById("review-queue");
     const status = document.getElementById("review-status");
+    const profileAlert = document.getElementById("profile-review-alert");
     const examples = [
         { author: "Анна", rating: 5, text: "Быстро нашла свой дом в каталоге и посмотрела тарифы." },
         { author: "Михаил", rating: 4, text: "Инструкция по подаче заявки понятная. Хотелось бы быстрее находить страницу проверки статуса." }
@@ -50,6 +51,15 @@ document.addEventListener("DOMContentLoaded", function () {
 
     function render() {
         const reviews = loadReviews();
+        const pending = reviews.filter(review => review.status === "pending");
+        if (profileAlert) {
+            profileAlert.hidden = !currentUser?.isAdmin || pending.length === 0;
+            document.getElementById("profile-review-link").textContent =
+                "Отзывы на модерации: " + pending.length;
+            return;
+        }
+        if (!list) return;
+
         const approved = reviews.filter(review => review.status === "approved");
         approved.sort((a, b) => {
             const byDate = Date.parse(b.createdAt) - Date.parse(a.createdAt);
@@ -74,7 +84,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
         if (!moderation || !currentUser?.isAdmin) return;
         moderation.hidden = false;
-        const pending = reviews.filter(review => review.status === "pending");
         queue.replaceChildren(...pending.map(review => {
             const card = reviewCard(review);
             for (const [label, nextStatus] of [["Одобрить", "approved"], ["Отклонить", "rejected"]]) {
@@ -135,4 +144,7 @@ document.addEventListener("DOMContentLoaded", function () {
         if (event.key === storageKey || event.key === null) render();
     });
     render();
+    if (moderation && !moderation.hidden && window.location.hash === "#review-moderation") {
+        moderation.scrollIntoView();
+    }
 });
