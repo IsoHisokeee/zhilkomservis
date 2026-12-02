@@ -36,13 +36,15 @@ document.addEventListener("DOMContentLoaded", function () {
         card.className = "contact-card";
         const title = document.createElement("h3");
         title.textContent = review.author + " · " + review.rating + "/5";
-        const details = document.createElement("p");
-        details.textContent = demo
-            ? "Демонстрационный отзыв"
-            : new Date(review.createdAt).toLocaleDateString("ru-RU");
+        card.append(title);
+        if (!demo) {
+            const details = document.createElement("p");
+            details.textContent = new Date(review.createdAt).toLocaleDateString("ru-RU");
+            card.append(details);
+        }
         const text = document.createElement("p");
         text.textContent = review.text;
-        card.append(title, details, text);
+        card.append(text);
         return card;
     }
 
