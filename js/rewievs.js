@@ -66,20 +66,20 @@ document.addEventListener("DOMContentLoaded", function () {
             return sort?.value === "rating" ? b.rating - a.rating || byDate : byDate;
         });
 
+        const publishedCount = approved.length + examples.length;
+        const publishedLabel = "Опубликовано: " + publishedCount;
         if (approved.length) {
             const average = approved.reduce((sum, review) => sum + review.rating, 0) / approved.length;
-            summary.textContent = "Средняя оценка: " + average.toLocaleString("ru-RU", {
+            summary.textContent = "Средняя оценка пользователей: " + average.toLocaleString("ru-RU", {
                 minimumFractionDigits: 1,
                 maximumFractionDigits: 1
-            }) + "/5 · Опубликовано: " + approved.length;
+            }) + "/5 · " + publishedLabel;
         } else {
-            summary.textContent = "Пока нет опубликованных оценок";
+            summary.textContent = publishedLabel + " · Пока нет пользовательских оценок";
         }
 
         const cards = (form ? approved : approved.slice(0, 2)).map(review => reviewCard(review));
-        if (form || !cards.length) {
-            cards.push(...examples.map(review => reviewCard(review, true)));
-        }
+        cards.push(...examples.map(review => reviewCard(review, true)));
         list.replaceChildren(...cards);
 
         if (!moderation || !currentUser?.isAdmin) return;
