@@ -914,6 +914,23 @@ footer {
     padding: 0.7rem;
 }
 
+#review-moderation {
+    margin-top: 2rem;
+}
+
+#review-queue {
+    display: grid;
+    gap: 1.25rem;
+}
+
+#review-queue .contact-card > .btn:first-of-type {
+    margin-top: 0.75rem;
+}
+
+#review-queue .contact-card > .btn + .btn {
+    margin-top: 0.5rem;
+}
+
 /* ─── Auth ─── */
 .auth-page {
     min-height: 100vh;
