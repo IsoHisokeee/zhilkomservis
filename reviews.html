@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Контакты — ЖилКомСервис</title>
+    <title>Отзывы — ЖилКомСервис</title>
     <link rel="canonical" href="https://isohisokeee.github.io/zhilkomservis/reviews.html">
     <link rel="stylesheet" href="css/style.css">
     <script defer src="js/metrika.js"></script>
@@ -34,7 +34,7 @@
 
 <section class="page-header">
     <div class="container">
-        <h1>Оставтье свой отзыв</h1>
+        <h1>Оставьте свой отзыв</h1>
         <p>Это важно для нас!</p>
     </div>
 </section>
@@ -46,7 +46,7 @@
 
             <form id="review-form">
                 <div class="form-group">
-                    <label for="review-author">ФИО</label>
+                    <label for="review-author">Имя или псевдоним</label>
                     <input
                         type="text"
                         id="review-author"
@@ -92,6 +92,25 @@
                 </button>
                 <p id="review-status" role="status"></p>
             </form>
+        </div>
+    </div>
+</section>
+
+<section class="section" aria-labelledby="reviews-title">
+    <div class="container">
+        <h2 id="reviews-title">Отзывы о сайте</h2>
+        <p id="reviews-summary"></p>
+        <div class="form-group">
+            <label for="review-sort">Сортировка</label>
+            <select id="review-sort">
+                <option value="recent">Сначала новые</option>
+                <option value="rating">Сначала с высокой оценкой</option>
+            </select>
+        </div>
+        <div id="reviews-list" class="contacts-grid"></div>
+        <div id="review-moderation" class="form-card" hidden>
+            <h2>Демонстрационная модерация</h2>
+            <div id="review-queue"></div>
         </div>
     </div>
 </section>
@@ -142,7 +161,6 @@
 </footer>
 
 <script src="js/data.js"></script>
-<script src="js/rewievs.js"></script>
 <script>
 document.addEventListener("DOMContentLoaded", function() {
     initData();
@@ -180,5 +198,6 @@ document.addEventListener("DOMContentLoaded", function() {
     });
 });
 </script>
+<script src="js/rewievs.js"></script>
 </body>
 </html>
