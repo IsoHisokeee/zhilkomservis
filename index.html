@@ -7,6 +7,8 @@
     <title>ЖилКомСервис — Управляющая компания</title>
     <link rel="canonical" href="https://isohisokeee.github.io/zhilkomservis/">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/newsletter.css">
+    <script defer src="js/newsletter.js"></script>
     <script defer src="js/metrika.js"></script>
     <meta property="og:title" content="ЖилКомСервис – портал для жильцов">
     <meta property="og:description" content="Найдите свой дом, посмотрите тарифы и узнайте, как подать заявку на ремонт на учебном портале.">
@@ -278,6 +280,41 @@
         </div>
         <div id="reviews-list" class="contacts-grid"></div>
         <p style="margin-top: 1.5rem;"><a class="btn btn-primary" href="reviews.html#review-form">Оставить отзыв</a></p>
+    </div>
+</section>
+
+<section id="newsletter" class="section" aria-labelledby="letter-title">
+    <div class="container">
+        <div class="letter-box">
+            <div class="letter-info">
+                <p class="letter-label">Почта для жильцов</p>
+                <h2 id="letter-title">Памятки о вашем доме</h2>
+                <p>Как описать поломку, найти заявку и разобраться в тарифах. В первую неделю пришлём три письма, затем по одному раз в две недели.</p>
+                <p class="letter-note">Учебная форма. Используйте вымышленные данные. Письма не отправляются.</p>
+            </div>
+            <div class="letter-controls">
+                <form id="letter-form" autocomplete="off" class="ym-disable-keys">
+                    <label for="letter-name">Имя</label>
+                    <input type="text" id="letter-name" placeholder="Анна" maxlength="60" required>
+                    <label for="letter-email">E-mail</label>
+                    <input type="email" id="letter-email" placeholder="anna@example.org" maxlength="254" required>
+                    <label class="letter-check"><input type="checkbox" id="letter-data" required>
+                        <span>Соглашаюсь на обработку имени и e-mail для подписки.</span></label>
+                    <label class="letter-check"><input type="checkbox" id="letter-mail" required>
+                        <span>Хочу получать памятки и рекламные письма «ЖилКомСервиса» по электронной почте.</span></label>
+                    <details>
+                        <summary>Условия учебной подписки</summary>
+                        <p>Имя и адрес нужны только для проверки полей. Форма не передаёт их на сервер и не сохраняет после отправки. В браузере остаются этап подписки, время и версия согласий. Отменить подписку и удалить эту запись можно здесь в любой момент.</p>
+                    </details>
+                    <button class="btn btn-primary" type="submit" disabled>Подписаться</button>
+                </form>
+                <div id="letter-result" role="status" tabindex="-1"></div>
+                <button id="letter-confirm" type="button" class="btn btn-primary" hidden>Подтвердить подписку</button>
+                <a id="letter-preview" href="welcome.html" hidden>Открыть первое письмо</a>
+                <button id="letter-stop" type="button" hidden>Отписаться</button>
+                <a id="letter-back" href="#newsletter" hidden>Вернуться к форме</a>
+            </div>
+        </div>
     </div>
 </section>
 
