@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://isohisokeee.github.io/zhilkomservis/about.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -47,5 +47,11 @@
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://isohisokeee.github.io/zhilkomservis/contacts.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>
