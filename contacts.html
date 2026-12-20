@@ -3,9 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Учебный проект «ЖилКомСервис». Адрес офиса, режим работы и контакты диспетчерской службы.">
-    <title>Контакты — ЖилКомСервис</title>
+    <title>Контакты «ЖилКомСервиса» | Телефон, адрес и часы работы</title>
+    <meta name="description" content="Учебный проект «ЖилКомСервис». Адрес офиса в Москве, часы приёма в будни и субботу, телефон диспетчера и электронная почта. Данные демонстрационные.">
+    <meta name="keywords" content="телефон управляющей компании, жилкомсервис телефон, график работы жилкомсервис">
+    <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://isohisokeee.github.io/zhilkomservis/contacts.html">
+    <meta property="og:title" content="Контакты «ЖилКомСервиса» | Телефон, адрес и часы работы">
+    <meta property="og:description" content="Учебный проект «ЖилКомСервис». Адрес офиса в Москве, часы приёма в будни и субботу, телефон диспетчера и электронная почта. Данные демонстрационные.">
+    <meta property="og:url" content="https://isohisokeee.github.io/zhilkomservis/contacts.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="ЖилКомСервис">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:image" content="https://isohisokeee.github.io/zhilkomservis/images/og-home.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="ЖилКомСервис. Дома, заявки на ремонт и тарифы">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Главная",
+          "item": "https://isohisokeee.github.io/zhilkomservis/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Контакты",
+          "item": "https://isohisokeee.github.io/zhilkomservis/contacts.html"
+        }
+      ]
+    }
+    </script>
     <link rel="stylesheet" href="css/style.css">
     <script defer src="js/metrika.js"></script>
 </head>
@@ -35,16 +69,21 @@
 
 <section class="page-header">
     <div class="container">
-        <h1>Контакты</h1>
-        <p>Демонстрационные контакты учебного проекта «ЖилКомСервис».</p>
+        <h1>Контакты «ЖилКомСервиса»</h1>
+        <p>Учебный проект. Адреса и телефоны приведены для примера.</p>
     </div>
 </section>
 
-<section class="section">
+<main class="section" style="padding-top:1.75rem">
     <div class="container">
         <div class="about-content">
-            <div class="contacts-grid">
+            <nav aria-label="Хлебные крошки" style="display:block;margin-bottom:1.5rem;font-size:0.94rem">
+                <a class="contact-link" href="./">Главная</a> <span aria-hidden="true"> / </span> <span aria-current="page">Контакты</span>
+            </nav>
+            <h2 style="margin-top:0">Адрес и часы приёма</h2>
+            <div class="contacts-grid" style="margin-top:1rem">
                 <div class="contact-card">
+                    <img src="images/office.svg" width="80" height="60" alt="Вход в офис под вывеской «ЖилКомСервис»" style="float:right;max-width:35%;height:auto;margin:0 0 8px 8px">
                     <h3>Офис</h3>
                     <p>г. Москва, ул. Строителей, д. 5</p>
                     <p><a class="contact-link" href="tel:+74951234567">+7 (495) 123-45-67</a></p>
@@ -55,10 +94,11 @@
                     <p>Пн–Пт: 09:00–18:00</p>
                     <p>Сб: 10:00–15:00</p>
                     <p>Вс: выходной</p>
-                    <p style="margin-top:0.5rem;font-size:0.82rem;color:#A0AEC0;">Аварийная служба — круглосуточно</p>
+                    <p style="margin-top:0.5rem;font-size:0.82rem;color:#A0AEC0;">Приём аварийных заявок круглосуточно</p>
                 </div>
                 <div class="contact-card">
                     <h3>Аварийная служба</h3>
+                    <p>Телефон диспетчера</p>
                     <p>+7 (495) 999-88-77</p>
                     <p style="font-size:0.88rem;color:#718096;">Круглосуточно, без выходных</p>
                 </div>
@@ -70,10 +110,10 @@
                     <p>р/с 40702810123450000001</p>
                 </div>
             </div>
-            <p><a href="about.html">О компании</a></p>
+            <p style="margin-top:1.5rem"><a class="contact-link" href="about.html">Услуги управляющей компании</a></p>
         </div>
     </div>
-</section>
+</main>
 
 <footer>
     <div class="container">
@@ -85,6 +125,7 @@
             <div class="footer-col">
                 <h4>Меню</h4>
                 <ul>
+                    <li><a href="about.html">О компании</a></li>
                     <li><a href="index.html">Главная</a></li>
                     <li><a href="houses.html">Дома</a></li>
                     <li><a href="tariffs.html">Тарифы</a></li>
